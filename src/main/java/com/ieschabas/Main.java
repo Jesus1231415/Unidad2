@@ -98,5 +98,22 @@ public class Main {
         alumno1.aprobado();
 
 
+        //Uso clase circulo
+        Circulo circulo1 = new Circulo(5.12,"Rojo");
+        Circulo circulo2 = new Circulo();
+        circulo2.setRadio(12.45);
+        circulo2.setColor("Rosita");
+        System.out.println();
+        circulo1.calcularArea();
+        System.out.println();
+        circulo2.calcularArea();
+
+        //Uso de la clase calculadora
+        Calculadora calc = new Calculadora(2.0, 10.0);
+        Calculadora calc2 = new Calculadora();
+        calc2.setNum1(10.5);
+        calc2.setNum2(0.0);
+        System.out.println("\nCalculadora");
+        calc2.division();
     }
 }
