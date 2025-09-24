@@ -2,7 +2,10 @@ package com.ieschabas;
 import java.util.Random;
 /**
  * La clase Random te da 10 numeros al azar
+ * @author jesmardel
+ * @version 1.0
  */
+
 
 public class NumerosAleatorios {
     public static void main(String[] args) {
