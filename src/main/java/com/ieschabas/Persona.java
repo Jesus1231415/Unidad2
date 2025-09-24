@@ -26,9 +26,9 @@ public class Persona {
         this.apellido = "marti de la rosa";
         this.telefono = "+34 678 94 42 41";
     }
-    public Persona() {
+    /*public Persona() {
     }
-
+*/
     /**
      * Constructo sobrecargado de la clase persona, crea una instruccion los
      * datos
