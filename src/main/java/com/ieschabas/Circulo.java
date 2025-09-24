@@ -3,6 +3,8 @@ package com.ieschabas;
 /**
  * La clase Circulo calcula el area de un circulo dado los atributos
  * radio
+ * @author jesmardel
+ * @version 1.0
  */
 public class Circulo {
     private double radio;
@@ -59,10 +61,11 @@ public class Circulo {
 
     /**
      * metodo para sacar el area del Circulo
-     * @return areaCirculo
+     *
+     * @return
      */
     public double calcularArea(){
-        return (this.radio*this.radio);
-        System.out.println("El area del circulo de color "+this.color+"\nes: "+this.calcularArea());
+        System.out.println("El area del ciruclo de color "+this.color+" es: "+(this.radio*this.radio));
+        return 0;
     }
 }
