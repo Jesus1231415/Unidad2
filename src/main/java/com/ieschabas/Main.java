@@ -27,6 +27,76 @@ public class Main {
         //Imprimimos todo el objeto
         System.out.println(persona1.toString());
 
+
+        //Uso de la clase rectangulo
+        rectangulo rectangulo1 = new rectangulo();
+
+        rectangulo rectangulo2 = new rectangulo(2.4,2.6);
+
+        //Setear la base y la altura del retangulo
+
+        rectangulo1.setBase(2.5);
+        rectangulo1.setAltura(2.5);
+
+        System.out.println("El area del rectangulo1: "+ rectangulo1.calculoArea());
+
+        System.out.println("El area del rectangulo2 : "+  rectangulo2.calculoArea());
+
+
+
+        //Uso de la clase cuentaBancaria
+
+        cuentaBancaria cuenta1= new cuentaBancaria();
+        cuentaBancaria cuenta2= new cuentaBancaria("Luis",10000);
+
+        //Setear el saldo y el titular
+
+        cuenta1.setTitular("Francisco");
+        cuenta1.setSaldo(5000);
+        cuenta1.ingresar(123);
+        cuenta2.retirar(123);
+
+        System.out.println("la cuenta bancaria del titutlar: "+cuenta1.getTitular()+" Tiene un saldo de: " + cuenta1.getSaldo()+"€");
+        System.out.println("la cuenta bancaria del titutlar: "+cuenta2.getTitular()+" Tiene un saldo de: " + cuenta2.getSaldo()+"€");
+
+
+        //Uso clase potenciaYRaiz
+
+        potenciaYRaiz raizypotencia1  = new potenciaYRaiz(10);
+        potenciaYRaiz raizypotencia2  = new potenciaYRaiz();
+
+        double resultadoRaiz1 = raizypotencia1.setRaiz();
+        raizypotencia2.setRaiz();
+
+        double resultadoRaiz2 = raizypotencia2.setRaiz();
+
+        System.out.println("El resultado de la raiz cuadrada es: "+ resultadoRaiz1);
+        System.out.println("El resultado de la raiz cuadrada es: "+ resultadoRaiz2);
+
+
+        //Uso de la clase libro
+        Libro libro1 = new Libro();
+        Libro libro2 = new Libro("El castillo infinito","Luis",215);
+
+        libro1.setTitulo("El principito");
+        libro1.setAutor("Gloria");
+        libro1.setPaginas(125);
+
+        System.out.println();
+        libro1.mostrarInformacion();
+
+        System.out.println();
+        libro2.mostrarInformacion();
+
+        //uso de la clase alumno
+        Alumno  alumno1 = new Alumno("jose",4.9);
+        Alumno alumno2 = new Alumno();
+        alumno2.setNombre("fran");
+        alumno2.setNota(5.6);
+
+        alumno2.aprobado();
+        alumno1.aprobado();
+
+
     }
 }
-//hola

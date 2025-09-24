@@ -18,14 +18,14 @@ public class Persona {
     /**
      * Constructor por defecto crea una instancia de persona sin datos
      */
-    /*
+
     public Persona() {
         this.edad = 17;
         this.dni = "123456789N";
         this.nombre = "Jesús";
         this.apellido = "marti de la rosa";
         this.telefono = "+34 678 94 42 41";
-    }*/
+    }
     public Persona() {
     }
 
